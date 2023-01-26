@@ -3,15 +3,15 @@
       ├── main
       │   ├── java
       │   │   └── com
-      │   │       └── example
-      │   │           └── demo
-      │   │               ├── DemoApplication.java
-      │   │               ├── config
-      │   │               ├── controller
-      │   │               ├── dao
-      │   │               ├── domain
-      │   │               ├── exception
-      │   │               └── service
+      │   │       └── instagram
+      │   │           ├── 📄 InstagramApplication.java
+      │   │           ├── 📂 config
+      │   │           ├── 📂 controller
+      │   │           ├── 📂 service
+      │   │           ├── 📂 dao
+      │   │           ├── 📂 domain
+      │   │           ├── 📂 dto
+      │   │           └── 📂 exception
       │   └── resources
       │       └── application.yml
 ```
