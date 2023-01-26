@@ -7,10 +7,20 @@
       │   │           ├── 📄 InstagramApplication.java
       │   │           ├── 📂 config
       │   │           ├── 📂 controller
+      │   │           │    └── 📂 post
+      │   │           │    └── 📂 user
       │   │           ├── 📂 service
+      │   │           │    └── 📂 post
+      │   │           │    └── 📂 user
       │   │           ├── 📂 dao
-      │   │           ├── 📂 domain
+      │   │           │    └── 📂 post
+      │   │           │    └── 📂 user
       │   │           ├── 📂 dto
+      │   │           │    └── 📂 post
+      │   │           │    └── 📂 user
+      │   │           ├── 📂 domain
+      │   │           │    └── 📂 post
+      │   │           │    └── 📂 user
       │   │           └── 📂 exception
       │   └── resources
       │       └── application.yml
