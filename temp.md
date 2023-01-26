@@ -1,3 +1,4 @@
+```bash
 └── src
       ├── main
       │   ├── java
@@ -13,3 +14,4 @@
       │   │               └── service
       │   └── resources
       │       └── application.yml
+```
