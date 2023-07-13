@@ -142,7 +142,7 @@
       |               |    ├── 📄 TestController.java  
       |               └── 📄 InstagramApplication.java  #애플리케이션 실행 클래스
       └── 📂 resources
-           ├── 📄 applicaiton.yml   #DB, 외부서비스, 로그 등의 연결 설정
+           └── 📄 applicaiton.yml   #DB, 외부서비스, 로그 등의 연결 설정
 📄 .gitignore  #깃허브 업로드시 제외 파일 관리  
 📄 build.gradle                                                                   
 📄 README.md
